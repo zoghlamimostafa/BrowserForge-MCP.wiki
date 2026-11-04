@@ -1,0 +1,1 @@
+MIT licensed · [Repository](https://github.com/zoghlamimostafa/BrowserForge-MCP) · [Issues](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues) · [Releases](https://github.com/zoghlamimostafa/BrowserForge-MCP/releases) · [Privacy](https://github.com/zoghlamimostafa/BrowserForge-MCP/blob/main/docs/PRIVACY.md)
