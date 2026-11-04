@@ -16,7 +16,7 @@
 
 **What is the difference between the three tokens?** *Extension token*: goes into the extension popup. *MCP token*: for your agent. *Dashboard token*: only for the dashboard page. Each opens only its own door.
 
-**It says the npm package does not exist.** Right: install from the release file for now ([[Install]], [issue #3](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/3)).
+**Where is the npm package?** [@el-makina-ai/browserforge-mcp](https://www.npmjs.com/package/@el-makina-ai/browserforge-mcp): `npm install -g @el-makina-ai/browserforge-mcp`, then `browserforge setup`. The unscoped name `browserforge-mcp` is not used ([[Install]]).
 
 **Can it get around CAPTCHAs or bot detection?** No evasion is built in. CAPTCHAs are yours to solve, except the opt-in solver that needs a local CapSkip app and YOLO mode.
 

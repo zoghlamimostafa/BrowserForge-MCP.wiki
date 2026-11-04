@@ -14,14 +14,14 @@ There are two parts: the **browser extension** (from the store) and the **local 
 Needs Node.js 22 or newer (the Windows installer brings its own).
 
 * **Windows:** use the installer, see [[Windows-Setup]].
-* **Linux, macOS, or Windows without the installer:** download `browserforge-mcp-<version>.tgz` from the [latest release](https://github.com/zoghlamimostafa/BrowserForge-MCP/releases/latest) and run:
+* **Linux, macOS, or Windows without the installer:** install the [npm package](https://www.npmjs.com/package/@el-makina-ai/browserforge-mcp):
 
 ```bash
-npm install -g ./browserforge-mcp-<version>.tgz
+npm install -g @el-makina-ai/browserforge-mcp
 browserforge setup
 ```
 
-> The package is not on the npm registry yet ([tracked here](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/3)), so install from the release file as above.
+  (Or install the `.tgz` from the [latest release](https://github.com/zoghlamimostafa/BrowserForge-MCP/releases/latest) with `npm install -g ./<file>.tgz`.)
 
 * **From source (developers):** `npm install && npm run build`, then `node apps/mcp-server/dist/cli.js serve`.
 

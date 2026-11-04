@@ -17,7 +17,6 @@ Local-first · the human approves · page content is data · no anti-bot evasion
 
 The planned work is on the public **[BrowserForge roadmap board](https://github.com/users/zoghlamimostafa/projects/1)** (Todo / In progress / Done) and tracked as GitHub issues labelled **roadmap**: **[open roadmap items](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues?q=is%3Aissue+label%3Aroadmap)**. Highlights:
 
-* Publish the package to npm, or change the install instructions ([#3](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/3))
 * Code-sign the Windows installer ([#4](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/4))
 * Test on real Windows and macOS machines ([#5](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/5))
 * Dashboard v2: switch plugins on/off with approval ([#7](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/7))
