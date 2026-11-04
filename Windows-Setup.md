@@ -4,9 +4,7 @@
 
 ## With the installer (recommended)
 
-> **Status:** the installer is built and tested on a real Windows machine by every run of the [Windows installer workflow](https://github.com/zoghlamimostafa/BrowserForge-MCP/actions/workflows/windows-installer.yml), and is attached to releases **from the next version on**. The current release (0.1.0) does not include it yet: until then use [[Install|the manual route]] below.
-
-1. Download `BrowserForge-Setup-<version>.exe` from the [latest release](https://github.com/zoghlamimostafa/BrowserForge-MCP/releases/latest) once it is attached. Windows 10 or newer, 64-bit.
+1. Download `BrowserForge-Setup-<version>.exe` from the [latest release](https://github.com/zoghlamimostafa/BrowserForge-MCP/releases/latest) (file `BrowserForge-Setup-0.2.0.exe`). Windows 10 or newer, 64-bit.
 2. Run it. If Windows says **"Windows protected your PC"**, choose **More info**, then **Run anyway**. The installer is not code-signed yet ([tracked here](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/4)).
 3. It installs for your user only (no administrator rights) into `%LOCALAPPDATA%\Programs\BrowserForge`, with its own copy of Node.js, and adds the `browserforge` command to your PATH.
 4. On the last page keep **Show the setup steps** ticked: it prints your extension token and the command to connect Claude Code or Codex.
