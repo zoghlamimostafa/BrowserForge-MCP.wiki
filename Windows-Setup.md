@@ -24,7 +24,7 @@ claude mcp add --transport http browserforge http://127.0.0.1:7345/mcp --header 
 
 ## Without the installer
 
-Install [Node.js 22](https://nodejs.org), then `npm install -g .\browserforge-mcp-<version>.tgz` (from the release page) and `browserforge setup`. Plugins that run programs (RenderCV) need the program's full path in their settings, for example `C:\Users\you\rendercv\.venv\Scripts\rendercv.exe`.
+Install [Node.js 22](https://nodejs.org), then `npm install -g @el-makina-ai/browserforge-mcp` and `browserforge setup`. Plugins that run programs (RenderCV) need the program's full path in their settings, for example `C:\Users\you\rendercv\.venv\Scripts\rendercv.exe`.
 
 ## Known differences on Windows
 
