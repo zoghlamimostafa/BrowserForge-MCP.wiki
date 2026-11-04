@@ -2,6 +2,10 @@
 
 # BrowserForge MCP
 
+[![BrowserForge demo: an agent fills a form, the extension popup asks you to approve the submit](https://raw.githubusercontent.com/zoghlamimostafa/BrowserForge-MCP/main/docs/assets/demo.gif)](https://github.com/zoghlamimostafa/BrowserForge-MCP/blob/main/docs/assets/demo.mp4)
+
+*The approval step. [Watch the full 73-second demo](https://github.com/zoghlamimostafa/BrowserForge-MCP/blob/main/docs/assets/demo.mp4): fill a form, approve the submit, turn traffic into an OpenAPI spec, open the dashboard. Recorded on the repo's demo site; a script plays the agent.*
+
 **Give your AI agent a real browser, and turn the traffic it sees into API docs and clients.**
 
 BrowserForge is a Chrome and Firefox extension plus a small local program. Your AI agent (Claude Code, OpenAI Codex, any MCP client) works **in your own browser, with your own logins**, and **you approve** anything consequential (submit, send, pay, passwords, uploads) with a click the agent cannot answer. Everything runs on `127.0.0.1`: there is no BrowserForge server, account or telemetry.
