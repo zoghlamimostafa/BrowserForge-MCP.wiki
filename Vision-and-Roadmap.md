@@ -22,6 +22,6 @@ The planned work is on the public **[BrowserForge roadmap board](https://github.
 * Dashboard v2: switch plugins on/off with approval ([#7](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/7))
 * A shared skill library ([#8](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/8))
 * First fine-tuned local decider ([#9](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/9))
-* Safari and Android explorations ([#14](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/14), [#15](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/15))
+* Safari and Android explorations ([#13](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/13), [#14](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/14))
 
 Have an idea? Open a [feature request or plugin idea](https://github.com/zoghlamimostafa/BrowserForge-MCP/issues/new/choose).
